@@ -1,0 +1,314 @@
+[
+ {
+  "file": "Feed-01-Foto-Generale",
+  "titolo": "Generale — Foto",
+  "pagina": "feed",
+  "h": 1350
+ },
+ {
+  "file": "Feed-02-Foto-Come-funziona",
+  "titolo": "Come funziona — Foto",
+  "pagina": "feed",
+  "h": 1350
+ },
+ {
+  "file": "Feed-03-Foto-Le-persone-di-DAP",
+  "titolo": "Le persone di DAP — Foto",
+  "pagina": "feed",
+  "h": 1350
+ },
+ {
+  "file": "Feed-04-Foto-Lo-specialista-risponde",
+  "titolo": "Lo specialista risponde — Foto",
+  "pagina": "feed",
+  "h": 1350
+ },
+ {
+  "file": "Feed-05-Foto-e-titolo-Generale",
+  "titolo": "Generale — Foto e titolo",
+  "pagina": "feed",
+  "h": 1350
+ },
+ {
+  "file": "Feed-06-Foto-e-titolo-Come-funziona",
+  "titolo": "Come funziona — Foto e titolo",
+  "pagina": "feed",
+  "h": 1350
+ },
+ {
+  "file": "Feed-07-Foto-e-titolo-Le-persone-di-DAP",
+  "titolo": "Le persone di DAP — Foto e titolo",
+  "pagina": "feed",
+  "h": 1350
+ },
+ {
+  "file": "Feed-08-Foto-e-titolo-Lo-specialista-risponde",
+  "titolo": "Lo specialista risponde — Foto e titolo",
+  "pagina": "feed",
+  "h": 1350
+ },
+ {
+  "file": "Feed-09-Testo-Generale",
+  "titolo": "Generale — Testo",
+  "pagina": "feed",
+  "h": 1350
+ },
+ {
+  "file": "Feed-10-Testo-Come-funziona",
+  "titolo": "Come funziona — Testo",
+  "pagina": "feed",
+  "h": 1350
+ },
+ {
+  "file": "Feed-11-Testo-Le-persone-di-DAP",
+  "titolo": "Le persone di DAP — Testo",
+  "pagina": "feed",
+  "h": 1350
+ },
+ {
+  "file": "Feed-12-Testo-Lo-specialista-risponde",
+  "titolo": "Lo specialista risponde — Testo",
+  "pagina": "feed",
+  "h": 1350
+ },
+ {
+  "file": "Feed-13-Domanda-e-risposta-Generale",
+  "titolo": "Generale — Domanda e risposta",
+  "pagina": "feed",
+  "h": 1350
+ },
+ {
+  "file": "Feed-14-Domanda-e-risposta-Come-funziona",
+  "titolo": "Come funziona — Domanda e risposta",
+  "pagina": "feed",
+  "h": 1350
+ },
+ {
+  "file": "Feed-15-Domanda-e-risposta-Le-persone-di-DAP",
+  "titolo": "Le persone di DAP — Domanda e risposta",
+  "pagina": "feed",
+  "h": 1350
+ },
+ {
+  "file": "Feed-16-Domanda-e-risposta-Lo-specialista-risponde",
+  "titolo": "Lo specialista risponde — Domanda e risposta",
+  "pagina": "feed",
+  "h": 1350
+ },
+ {
+  "file": "Feed-17-Marchio-Generale",
+  "titolo": "Generale — Marchio",
+  "pagina": "feed",
+  "h": 1350
+ },
+ {
+  "file": "Feed-18-Marchio-Come-funziona",
+  "titolo": "Come funziona — Marchio",
+  "pagina": "feed",
+  "h": 1350
+ },
+ {
+  "file": "Feed-19-Marchio-Le-persone-di-DAP",
+  "titolo": "Le persone di DAP — Marchio",
+  "pagina": "feed",
+  "h": 1350
+ },
+ {
+  "file": "Feed-20-Marchio-Lo-specialista-risponde",
+  "titolo": "Lo specialista risponde — Marchio",
+  "pagina": "feed",
+  "h": 1350
+ },
+ {
+  "file": "Storia-01-Testo-Generale",
+  "titolo": "Generale — Testo",
+  "pagina": "storie",
+  "h": 1920
+ },
+ {
+  "file": "Storia-02-Testo-Come-funziona",
+  "titolo": "Come funziona — Testo",
+  "pagina": "storie",
+  "h": 1920
+ },
+ {
+  "file": "Storia-03-Testo-Le-persone-di-DAP",
+  "titolo": "Le persone di DAP — Testo",
+  "pagina": "storie",
+  "h": 1920
+ },
+ {
+  "file": "Storia-04-Testo-Lo-specialista-risponde",
+  "titolo": "Lo specialista risponde — Testo",
+  "pagina": "storie",
+  "h": 1920
+ },
+ {
+  "file": "Storia-05-Foto-Generale",
+  "titolo": "Generale — Foto",
+  "pagina": "storie",
+  "h": 1920
+ },
+ {
+  "file": "Storia-06-Foto-Come-funziona",
+  "titolo": "Come funziona — Foto",
+  "pagina": "storie",
+  "h": 1920
+ },
+ {
+  "file": "Storia-07-Foto-Le-persone-di-DAP",
+  "titolo": "Le persone di DAP — Foto",
+  "pagina": "storie",
+  "h": 1920
+ },
+ {
+  "file": "Storia-08-Foto-Lo-specialista-risponde",
+  "titolo": "Lo specialista risponde — Foto",
+  "pagina": "storie",
+  "h": 1920
+ },
+ {
+  "file": "Carosello-Generale-01A-Apertura-testo",
+  "titolo": "Generale — Apertura testo",
+  "pagina": "caroselli",
+  "h": 1350
+ },
+ {
+  "file": "Carosello-Generale-01B-Apertura-foto-e-titolo",
+  "titolo": "Generale — Apertura foto e titolo",
+  "pagina": "caroselli",
+  "h": 1350
+ },
+ {
+  "file": "Carosello-Generale-02-Foto",
+  "titolo": "Generale — Foto 1",
+  "pagina": "caroselli",
+  "h": 1350
+ },
+ {
+  "file": "Carosello-Generale-03-Domanda-e-risposta",
+  "titolo": "Generale — Domanda e risposta",
+  "pagina": "caroselli",
+  "h": 1350
+ },
+ {
+  "file": "Carosello-Generale-04-Foto",
+  "titolo": "Generale — Foto 2",
+  "pagina": "caroselli",
+  "h": 1350
+ },
+ {
+  "file": "Carosello-Generale-05-Chiusura-marchio",
+  "titolo": "Generale — Chiusura marchio",
+  "pagina": "caroselli",
+  "h": 1350
+ },
+ {
+  "file": "Carosello-Come-funziona-01A-Apertura-testo",
+  "titolo": "Come funziona — Apertura testo",
+  "pagina": "caroselli",
+  "h": 1350
+ },
+ {
+  "file": "Carosello-Come-funziona-01B-Apertura-foto-e-titolo",
+  "titolo": "Come funziona — Apertura foto e titolo",
+  "pagina": "caroselli",
+  "h": 1350
+ },
+ {
+  "file": "Carosello-Come-funziona-02-Foto",
+  "titolo": "Come funziona — Foto 1",
+  "pagina": "caroselli",
+  "h": 1350
+ },
+ {
+  "file": "Carosello-Come-funziona-03-Domanda-e-risposta",
+  "titolo": "Come funziona — Domanda e risposta",
+  "pagina": "caroselli",
+  "h": 1350
+ },
+ {
+  "file": "Carosello-Come-funziona-04-Foto",
+  "titolo": "Come funziona — Foto 2",
+  "pagina": "caroselli",
+  "h": 1350
+ },
+ {
+  "file": "Carosello-Come-funziona-05-Chiusura-marchio",
+  "titolo": "Come funziona — Chiusura marchio",
+  "pagina": "caroselli",
+  "h": 1350
+ },
+ {
+  "file": "Carosello-Le-persone-di-DAP-01A-Apertura-testo",
+  "titolo": "Le persone di DAP — Apertura testo",
+  "pagina": "caroselli",
+  "h": 1350
+ },
+ {
+  "file": "Carosello-Le-persone-di-DAP-01B-Apertura-foto-e-titolo",
+  "titolo": "Le persone di DAP — Apertura foto e titolo",
+  "pagina": "caroselli",
+  "h": 1350
+ },
+ {
+  "file": "Carosello-Le-persone-di-DAP-02-Foto",
+  "titolo": "Le persone di DAP — Foto 1",
+  "pagina": "caroselli",
+  "h": 1350
+ },
+ {
+  "file": "Carosello-Le-persone-di-DAP-03-Domanda-e-risposta",
+  "titolo": "Le persone di DAP — Domanda e risposta",
+  "pagina": "caroselli",
+  "h": 1350
+ },
+ {
+  "file": "Carosello-Le-persone-di-DAP-04-Foto",
+  "titolo": "Le persone di DAP — Foto 2",
+  "pagina": "caroselli",
+  "h": 1350
+ },
+ {
+  "file": "Carosello-Le-persone-di-DAP-05-Chiusura-marchio",
+  "titolo": "Le persone di DAP — Chiusura marchio",
+  "pagina": "caroselli",
+  "h": 1350
+ },
+ {
+  "file": "Carosello-Lo-specialista-risponde-01A-Apertura-testo",
+  "titolo": "Lo specialista risponde — Apertura testo",
+  "pagina": "caroselli",
+  "h": 1350
+ },
+ {
+  "file": "Carosello-Lo-specialista-risponde-01B-Apertura-foto-e-titolo",
+  "titolo": "Lo specialista risponde — Apertura foto e titolo",
+  "pagina": "caroselli",
+  "h": 1350
+ },
+ {
+  "file": "Carosello-Lo-specialista-risponde-02-Foto",
+  "titolo": "Lo specialista risponde — Foto 1",
+  "pagina": "caroselli",
+  "h": 1350
+ },
+ {
+  "file": "Carosello-Lo-specialista-risponde-03-Domanda-e-risposta",
+  "titolo": "Lo specialista risponde — Domanda e risposta",
+  "pagina": "caroselli",
+  "h": 1350
+ },
+ {
+  "file": "Carosello-Lo-specialista-risponde-04-Foto",
+  "titolo": "Lo specialista risponde — Foto 2",
+  "pagina": "caroselli",
+  "h": 1350
+ },
+ {
+  "file": "Carosello-Lo-specialista-risponde-05-Chiusura-marchio",
+  "titolo": "Lo specialista risponde — Chiusura marchio",
+  "pagina": "caroselli",
+  "h": 1350
+ }
+]
